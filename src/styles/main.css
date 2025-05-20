@@ -1,0 +1,80 @@
+@keyframes dimOP {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.2;
+    }
+}
+
+.firstSection {
+    display: grid;
+    height: 100dvh;
+    width: 100dvw;
+}
+
+.signature_custom {
+    margin: 1dvw;
+    font-weight: 400;
+    font-size: 19;
+}
+
+.name {
+    align-content: end;
+    margin-left: 5dvw;
+    margin-bottom: 8dvh;
+    font-size: 3.5dvh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.mandeep_name {
+    font-size: 10dvh;
+}
+
+.secondSection {
+    display: flex;
+    height: 120dvh;
+    width: 100dvw;
+    padding: 5dvh;
+    margin: 0;
+    /* background-color: red; */
+    overflow: hidden;
+}
+
+.thirdSection {
+    display: flex;
+    height: 100dvh;
+    width: 100dvw;
+    padding: 5dvh;
+    margin: 0;
+    /* background-color: black; */
+}
+
+.CelebrationText {
+    font-size: 3dvw;
+    display: flex;
+    flex-direction: column;
+    width: 95dvw;
+    height: 95dvh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* margin: auto; */
+}
+
+.dimOpacity {
+    animation: dimOP 1s forwards;
+}
+
+.poetry {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    /* text-align: center; */
+    width: 95dvw;
+    height: 95dvh;
+    font-size: 20px;
+}
