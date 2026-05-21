@@ -167,7 +167,7 @@ With all the gratitude my heart can hold — thank you. For everything seen, and
                 loop
                 muted
               >
-                <source src="./video_1.mp4" type="video/mp4" />
+                <source src="https://githubusercontent.com/video_1.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -191,7 +191,7 @@ With all the gratitude my heart can hold — thank you. For everything seen, and
                 loop
                 muted
               >
-                <source src="./video_2.mp4" type="video/mp4" />
+                <source src="https://githubusercontent.com/video_2.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
