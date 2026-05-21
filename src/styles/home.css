@@ -1,7 +1,16 @@
+<<<<<<< HEAD
 .main_container {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100dvw;
     height: 100dvh;
+=======
+.main_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100dvw;
+    height: 100dvh;
+>>>>>>> 5d995ef3a1ee5e19ef5dd720a1233d1866160b29
 }
