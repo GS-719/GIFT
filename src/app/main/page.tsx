@@ -167,7 +167,7 @@ With all the gratitude my heart can hold — thank you. For everything seen, and
                 loop
                 muted
               >
-                <source src="https://github.com/GS-719/GIFT/raw/refs/heads/main/public/video_1.mp4" type="video/mp4" />
+                <source src="https://covering-oregon-golden-longest.trycloudflare.com/stream/video_1.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -191,7 +191,7 @@ With all the gratitude my heart can hold — thank you. For everything seen, and
                 loop
                 muted
               >
-                <source src="https://github.com/GS-719/GIFT/raw/refs/heads/main/public/video_2.mp4" type="video/mp4" />
+                <source src="https://covering-oregon-golden-longest.trycloudflare.com/stream/video_2.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
